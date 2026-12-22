@@ -66,21 +66,6 @@ Alguns projetos que representam minha experiência, habilidades técnicas e evol
         </a>
       </p>
     </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🚗 Off Driver</h3>
-      <p align="center">
-        Aplicação mobile voltada ao gerenciamento de corridas e à experiência do usuário.
-      </p>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=react,ts" />
-      </p>
-      <p align="center">
-        <a href="LINK_DO_REPOSITORIO">
-          <strong>Visualizar projeto →</strong>
-        </a>
-      </p>
-    </td>
-  </tr>
 </table>
 
 ---
