@@ -29,7 +29,7 @@ Atualmente, meus principais interesses são:
 ### Frameworks e ambientes
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,react,reactnative" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,react" />
 </p>
 
 ### Bancos de dados
