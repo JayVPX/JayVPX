@@ -1,9 +1,11 @@
 João Praxedes
+
 Full Stack Developer | AI Engineering | Cybersecurity
 
 Desenvolvedor em constante evolução, interessado em construir soluções tecnológicas, explorar novas possibilidades da inteligência artificial e aprofundar conhecimentos em segurança da informação.
 
-🚀 Sobre mim
+🚀 Sobre mim  
+
 Tenho como objetivo aprimorar continuamente meus conhecimentos nas mais variadas práticas da minha profissão, buscando evoluir tecnicamente, aprender novas tecnologias e desenvolver soluções cada vez melhores.
 
 Atualmente, meus principais interesses são:
@@ -14,19 +16,19 @@ Atualmente, meus principais interesses são:
 📚 Aprendizado contínuo e evolução profissional
 🛠️ Tecnologias e ferramentas
 
-Linguagens de programação
+Linguagens de programação:
 
 <p>
 <img src="https://skillicons.dev/icons?i=js,ts,python,cs" />
 </p>
 
-Frameworks e ambientes
+Frameworks e ambientes:
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,react" />
+<img src="https://skillicons.dev/icons?i=nodejs,react,reactnative" />
 </p>
 
-Bancos de dados
+Bancos de dados:
 
 <p>
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" />
