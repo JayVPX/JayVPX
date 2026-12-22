@@ -1,16 +1,12 @@
-# 👋 Olá, eu sou João Praxedes!
+# João Praxedes!
 
 ### 💻 Full Stack Developer | 🤖 AI Engineering | 🔐 Cybersecurity
-
-Desenvolvedor apaixonado por tecnologia e inovação, sempre em busca de novos conhecimentos e desafios. Tenho interesse em construir soluções eficientes, explorar as possibilidades da Inteligência Artificial e aprofundar meus conhecimentos em Segurança da Informação.
 
 ---
 
 ## 🚀 Sobre mim
 
-Acredito que a evolução profissional é resultado da curiosidade, dedicação e aprendizado constante.
-
-Meu objetivo é aprimorar continuamente minhas habilidades técnicas, explorar novas tecnologias e desenvolver soluções que unam qualidade, eficiência e inovação.
+Desenvolvedor apaixonado por tecnologia e inovação, sempre em busca de novos conhecimentos e desafios. Tenho interesse em construir soluções eficientes, explorar as possibilidades da Inteligência Artificial e aprofundar meus conhecimentos em Segurança da Informação.
 
 Atualmente, meus principais interesses são:
 
