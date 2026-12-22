@@ -4,9 +4,6 @@ Full Stack Developer | AI Engineering | Cybersecurity
 Desenvolvedor em constante evolução, interessado em construir soluções tecnológicas, explorar novas possibilidades da inteligência artificial e aprofundar conhecimentos em segurança da informação.
 
 🚀 Sobre mim
-
-Olá! Sou João Praxedes, desenvolvedor iniciante apaixonado por tecnologia e desenvolvimento de software.
-
 Tenho como objetivo aprimorar continuamente meus conhecimentos nas mais variadas práticas da minha profissão, buscando evoluir tecnicamente, aprender novas tecnologias e desenvolver soluções cada vez melhores.
 
 Atualmente, meus principais interesses são:
@@ -16,6 +13,7 @@ Atualmente, meus principais interesses são:
 🔐 Cybersecurity
 📚 Aprendizado contínuo e evolução profissional
 🛠️ Tecnologias e ferramentas
+
 Linguagens de programação
 
 <p>
