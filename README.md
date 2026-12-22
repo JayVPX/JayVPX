@@ -50,7 +50,38 @@ Atualmente, meus principais interesses são:
 
 Alguns projetos que representam minha experiência, habilidades técnicas e evolução como desenvolvedor.
 
-\<table>   \<tr>     \<td width="50%">       \<h3 align="center">🏥 Plataforma de Gestão em Terapia Ocupacional\</h3>       \<p align="center">         Aplicação web para gerenciamento de pacientes, responsáveis, agendamentos e acompanhamentos terapêuticos.       \</p>       \<p align="center">         \<img src="[https://skillicons.dev/icons?i=react,ts,nodejs,express,postgres](https://skillicons.dev/icons?i=react,ts,nodejs,express,postgres)" />       \</p>       \<p align="center">         \<a href="LINK_DO_REPOSITORIO">           \<strong>Visualizar projeto →\</strong>         \</a>       \</p>     \</td>     \<td width="50%">       \<h3 align="center">🚗 Off Driver\</h3>       \<p align="center">         Aplicação mobile voltada ao gerenciamento de corridas e à experiência do usuário.       \</p>       \<p align="center">         \<img src="[https://skillicons.dev/icons?i=react,ts](https://skillicons.dev/icons?i=react,ts)" />       \</p>       \<p align="center">         \<a href="LINK_DO_REPOSITORIO">           \<strong>Visualizar projeto →\</strong>         \</a>       \</p>     \</td>   \</tr> \</table>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🏥 Plataforma de Gestão em Terapia Ocupacional</h3>
+      <p align="center">
+        Aplicação web para gerenciamento de pacientes, responsáveis, agendamentos e acompanhamentos terapêuticos.
+      </p>
+      <p align="center">
+        <img src="https://skillicons.dev/icons?i=react,ts,nodejs,express,postgres" />
+      </p>
+      <p align="center">
+        <a href="LINK_DO_REPOSITORIO">
+          <strong>Visualizar projeto →</strong>
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🚗 Off Driver</h3>
+      <p align="center">
+        Aplicação mobile voltada ao gerenciamento de corridas e à experiência do usuário.
+      </p>
+      <p align="center">
+        <img src="https://skillicons.dev/icons?i=react,ts" />
+      </p>
+      <p align="center">
+        <a href="LINK_DO_REPOSITORIO">
+          <strong>Visualizar projeto →</strong>
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
