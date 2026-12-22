@@ -61,12 +61,12 @@ Alguns projetos que representam minha experiência, habilidades técnicas e evol
         <img src="https://skillicons.dev/icons?i=react,ts,nodejs,express,postgres" />
       </p>
       <p align="center">
-        <a href="https://github.com/JayVPX/T.O-project-front">
+        <a href="https://github.com/JayVPX/T.O-project-front" target="_blank">
           <strong>Visualizar frontend do projeto→</strong>
         </a>
       </p>
       <p align="center">
-        <a href="https://github.com/JayVPX/T.O-project-back">
+        <a href="https://github.com/JayVPX/T.O-project-back" target="_blank">
           <strong>Visualizar backend do projeto→</strong>
         </a>
       </p>
@@ -91,20 +91,12 @@ Alguns projetos que representam minha experiência, habilidades técnicas e evol
 ## 🌐 Vamos nos conectar?
 
 <p>
-  <a href="https://www.linkedin.com/in/joao-costa-praxedes/">
+  <a href="https://www.linkedin.com/in/joao-costa-praxedes/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://github.com/JayVPX">
+  <a href="https://github.com/JayVPX" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-JayVPX-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 ---
-
-<p align="center">
-  <i>"A evolução é resultado da curiosidade, dedicação e aprendizado constante."</i>
-</p>
-
-<p align="center">
-  ⭐ Obrigado pela visita!
-</p>
