@@ -61,8 +61,13 @@ Alguns projetos que representam minha experiência, habilidades técnicas e evol
         <img src="https://skillicons.dev/icons?i=react,ts,nodejs,express,postgres" />
       </p>
       <p align="center">
-        <a href="LINK_DO_REPOSITORIO">
-          <strong>Visualizar projeto →</strong>
+        <a href="https://github.com/JayVPX/T.O-project-front">
+          <strong>Visualizar frontend do projeto→</strong>
+        </a>
+      </p>
+      <p align="center">
+        <a href="https://github.com/JayVPX/T.O-project-back">
+          <strong>Visualizar backend do projeto→</strong>
         </a>
       </p>
     </td>
